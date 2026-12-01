@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhishGuard | Phishing Awareness Training</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-icon">🛡</span> PhishGuard</a>
+    <nav aria-label="Main navigation">
+      <a href="#learn">Learn</a>
+      <a href="#examples">Examples</a>
+      <a href="#safety">Stay Safe</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">CYBER SECURITY AWARENESS</p>
+        <h1>Think Before You <span>Click.</span></h1>
+        <p class="hero-text">Learn how to recognize phishing attempts, identify suspicious messages and protect your personal information online.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#learn">Start Learning</a>
+          <a class="btn secondary" href="#quiz">Take the Quiz</a>
+        </div>
+        <p class="hero-note">A safe, educational training experience. No real credentials are requested or collected.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="shield">🛡️</div>
+        <div class="floating-card mail-card">✉️ <span>Check the sender</span></div>
+        <div class="floating-card link-card">🔗 <span>Inspect links</span></div>
+        <div class="floating-card lock-card">🔒 <span>Protect your data</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="learn">
+      <div class="section-heading">
+        <p class="eyebrow">01 / UNDERSTAND THE THREAT</p>
+        <h2>What is phishing?</h2>
+        <p>Phishing is a type of social engineering attack in which criminals pretend to be a trusted person or organization to trick people into revealing information, opening harmful files or visiting unsafe websites.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card"><div class="card-icon">📧</div><h3>Email phishing</h3><p>Fraudulent emails that imitate trusted organizations and try to make recipients click a link or share sensitive details.</p></article>
+        <article class="info-card"><div class="card-icon">📱</div><h3>Smishing</h3><p>Phishing messages sent through SMS or messaging apps, often using delivery, banking or account-warning stories.</p></article>
+        <article class="info-card"><div class="card-icon">🎯</div><h3>Spear phishing</h3><p>A targeted message customized with details about a particular person, team or organization.</p></article>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="examples">
+      <div class="section-heading">
+        <p class="eyebrow">02 / SPOT THE WARNING SIGNS</p>
+        <h2>Would you trust this message?</h2>
+        <p>These are fictional training examples. Select a message to see the warning signs.</p>
+      </div>
+      <div class="example-layout">
+        <div class="example-list" role="tablist" aria-label="Training message examples">
+          <button class="example-tab active" data-example="0" role="tab" aria-selected="true">Example 1 · Urgent account alert</button>
+          <button class="example-tab" data-example="1" role="tab" aria-selected="false">Example 2 · Prize notification</button>
+          <button class="example-tab" data-example="2" role="tab" aria-selected="false">Example 3 · Unexpected attachment</button>
+        </div>
+        <article class="email-preview">
+          <div class="email-top"><span>TRAINING SIMULATION</span><span class="fake-badge">FICTIONAL</span></div>
+          <div class="email-row"><b>From</b><span id="sender">Account Support &lt;notice@example.invalid&gt;</span></div>
+          <div class="email-row"><b>Subject</b><span id="subject">Urgent: Your account needs attention</span></div>
+          <div class="email-body" id="emailBody">Your account will be restricted today. Confirm your details immediately to avoid interruption.</div>
+          <div class="email-warning" id="warningText"><b>Warning signs:</b> urgent language, an unfamiliar sender and a request to confirm account details.</div>
+        </article>
+      </div>
+      <div class="signs-grid">
+        <div><span>⚠️</span><h3>Urgent pressure</h3><p>Threats, countdowns or demands to act immediately.</p></div>
+        <div><span>👤</span><h3>Unknown sender</h3><p>Unexpected messages or addresses that do not match the claimed organization.</p></div>
+        <div><span>🔗</span><h3>Suspicious links</h3><p>Unexpected links, misspelled domains or destinations that do not match the message.</p></div>
+        <div><span>🔐</span><h3>Requests for secrets</h3><p>Messages asking for passwords, OTPs, PINs or bank details.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="safety">
+      <div class="section-heading">
+        <p class="eyebrow">03 / PROTECT YOURSELF</p>
+        <h2>Pause. Check. Protect.</h2>
+        <p>Use these habits whenever you receive an unexpected message or link.</p>
+      </div>
+      <div class="safety-list">
+        <div class="safety-item"><span class="number">01</span><div><h3>Verify the sender</h3><p>Check the full email address or phone number. If unsure, contact the organization using a trusted official channel.</p></div></div>
+        <div class="safety-item"><span class="number">02</span><div><h3>Inspect before opening</h3><p>Do not open unexpected attachments or click suspicious links. Check the actual domain carefully.</p></div></div>
+        <div class="safety-item"><span class="number">03</span><div><h3>Never share verification secrets</h3><p>Do not share passwords, PINs or one-time passcodes in response to a message or phone call.</p></div></div>
+        <div class="safety-item"><span class="number">04</span><div><h3>Report and delete</h3><p>Report suspicious messages to your email provider, organization or relevant service, then remove them.</p></div></div>
+        <div class="safety-item"><span class="number">05</span><div><h3>Use account protection</h3><p>Use unique passwords, a password manager and multi-factor authentication where available.</p></div></div>
+      </div>
+      <div class="tip-banner"><span>💡</span><p><b>Remember:</b> A familiar logo or a professional-looking message does not prove that a message is genuine.</p></div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="section-heading">
+        <p class="eyebrow">04 / TEST YOUR KNOWLEDGE</p>
+        <h2>Phishing awareness quiz</h2>
+        <p>Answer all five questions and check your score.</p>
+      </div>
+      <div class="quiz-card">
+        <div class="quiz-progress"><span id="progressText">Question 1 of 5</span><div class="progress-track"><div id="progressBar"></div></div></div>
+        <div id="questionArea">
+          <h3 id="questionText"></h3>
+          <div id="answerOptions" class="answer-options"></div>
+          <p id="feedback" class="feedback" aria-live="polite"></p>
+          <div class="quiz-actions"><button class="btn primary" id="nextBtn" disabled>Next Question</button></div>
+        </div>
+        <div id="resultArea" class="result-area" hidden>
+          <div class="result-icon">🏆</div><h3>Quiz completed!</h3>
+          <p class="score" id="scoreText"></p><p id="resultMessage"></p>
+          <button class="btn primary" id="restartBtn">Try Again</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">STAY ALERT. STAY SECURE.</p>
+      <h2>Your strongest defense is awareness.</h2>
+      <p>Stop, think and verify before you trust a message.</p>
+      <a class="btn light" href="#home">Back to Top ↑</a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home">🛡 PhishGuard</a><p>Cyber Security Internship Project · CodeAlpha · Phishing Awareness Training</p><small>Educational demonstration only. Examples are fictional and do not collect personal data.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>

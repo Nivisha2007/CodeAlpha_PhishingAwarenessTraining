@@ -41,5 +41,4 @@ This project is for awareness and education only. All sample messages use fictio
 4. Explain the five safety practices.
 5. Complete the quiz and show the final score.
 
-## Internship submission reminder
-Review the CodeAlpha instructions and submission form. Add your own name and internship details if required, test the website, upload the source files to a GitHub repository named `CodeAlpha_PhishingAwarenessTraining`, and follow the internship's submission process.
+
